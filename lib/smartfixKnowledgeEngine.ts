@@ -231,7 +231,7 @@ export const INITIAL_KNOWLEDGE_BASE: KnowledgeItem[] = [
     title: "Official Communication Channels & Escalation Protocol",
     domain: "COMPANY",
     category: "Operations",
-    content: "Primary phone hotlines: 0813 978 4331 and 0907 529 2999. Dedicated WhatsApp Operations Desk: 0813 978 4331. Official email inquiries: info@smartfixinnovative.com. Emergency containment hotline (gas leaks, generator power faults): 0813 978 4331 (Immediate Priority Dispatch).",
+    content: "Phone and WhatsApp quote line: +234 813 978 4331. Official email inquiries: info@smartfixinnovative.com. Emergency containment hotline (gas leaks, generator power faults): 0813 978 4331 (Immediate Priority Dispatch).",
     source: "SmartFix Operational Communications Standard",
     sourceType: "SOP",
     hierarchyLevel: 1,
