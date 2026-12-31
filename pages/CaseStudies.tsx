@@ -97,7 +97,7 @@ export default function CaseStudies() {
             ))}
           </div>
           <p className="mt-6 text-xs text-center text-[var(--muted-foreground)] opacity-70">
-            Case studies shown are representative examples. Contact us for detailed project references.
+            Scenarios shown are illustrative examples only. Contact us on WhatsApp for a quote based on your site.
           </p>
 
           {/* CTA */}
