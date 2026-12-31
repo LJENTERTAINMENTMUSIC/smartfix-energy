@@ -67,7 +67,7 @@ export default function CaseStudies() {
               <br /><span className="text-gradient-green">TO PERFORMANCE</span>
             </h1>
             <p className="mt-6 max-w-2xl text-base text-[var(--muted-foreground)] leading-relaxed reveal reveal-delay-2">
-              Real challenges, real assessments, real solutions. See how SmartFix transforms energy
+              Illustrative scenarios based on common Nigerian energy challenges. See how SmartFix transforms energy
               systems for businesses across Nigeria.
             </p>
           </div>
