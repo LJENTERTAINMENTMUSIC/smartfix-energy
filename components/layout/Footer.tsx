@@ -31,7 +31,6 @@ const footerSections = [
     links: [
       { label: "My SmartFix Portal", path: "/portal" },
       { label: "Track My Project", path: "/track" },
-      { label: "Request Service", path: "/request-quote" },
       { label: "Request Quote", path: "/request-quote" },
       { label: "WhatsApp", path: SMARTFIX_CONTACT.whatsapp, external: true },
     ],
@@ -56,8 +55,6 @@ export default function Footer() {
               <a href={`tel:${SMARTFIX_CONTACT.phone1Intl}`} className="flex items-center gap-2 hover:text-[var(--energy-green)] transition-colors">
                 <Phone className="w-4 h-4" /> {SMARTFIX_CONTACT.phone1}
               </a>
-              <a href={`tel:${SMARTFIX_CONTACT.phone2Intl}`} className="flex items-center gap-2 hover:text-[var(--energy-green)] transition-colors">
-                <Phone className="w-4 h-4 opacity-0 md:opacity-100" /> {SMARTFIX_CONTACT.phone2}
               </a>
               <a href={`mailto:${SMARTFIX_CONTACT.emailGeneral}`} className="flex items-center gap-2 hover:text-[var(--energy-green)] transition-colors">
                 <Mail className="w-4 h-4" /> {SMARTFIX_CONTACT.emailGeneral}
