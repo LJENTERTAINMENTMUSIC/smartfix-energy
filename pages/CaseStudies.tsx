@@ -3,27 +3,27 @@ import { MapPin, Building2, AlertTriangle, Search, Wrench, CheckCircle, Trending
 
 const caseStudies = [
   {
-    client: "Logistics Company",
+    client: "Example: Logistics Company",
     location: "Lagos",
-    challenge: "High fuel costs across a 30-vehicle petrol fleet, with monthly fuel spend exceeding ₦2.5M.",
+    challenge: "High fuel costs across a 30-vehicle petrol fleet, with high monthly fuel spend (assessed on site).",
     assessment: "Fleet energy assessment revealed conversion feasibility for 85% of vehicles.",
     solution: "Phased CNG conversion rollout with maintained fuel tracking and SmartFix managed servicing.",
     implementation: "Conversion completed over 6 weeks with zero operational downtime.",
-    result: "Fuel costs reduced by 40% within the first quarter post-conversion.",
+    result: "Target: lower fuel cost per kilometre, measured after conversion.",
     maintenance: "Ongoing SmartFix managed maintenance contract with quarterly servicing.",
   },
   {
-    client: "Hospitality Group",
+    client: "Example: Hospitality Group",
     location: "Abeokuta, Ogun",
     challenge: "Unreliable grid power and high diesel consumption for hotel operations.",
     assessment: "Energy audit identified generator inefficiency and solar potential.",
     solution: "Hybrid system: solar PV + battery storage + CNG generator conversion + grid integration.",
     implementation: "Phased installation over 8 weeks with system commissioning and staff training.",
-    result: "Diesel consumption reduced by 60%; reliable 24/7 power achieved.",
+    result: "Target: less diesel runtime and more reliable backup power.",
     maintenance: "Annual maintenance contract with priority emergency support.",
   },
   {
-    client: "Manufacturing Facility",
+    client: "Example: Manufacturing Facility",
     location: "Ibadan, Oyo",
     challenge: "Prime power needs for continuous manufacturing operations with frequent grid outages.",
     assessment: "Load profiling and generator audit identified optimization opportunities.",
@@ -35,13 +35,13 @@ const caseStudies = [
 ];
 
 const fields = [
-  { icon: Building2, key: "client", label: "Client" },
+  { icon: Building2, key: "client", label: "Example" },
   { icon: MapPin, key: "location", label: "Location" },
   { icon: AlertTriangle, key: "challenge", label: "Challenge" },
   { icon: Search, key: "assessment", label: "Assessment" },
   { icon: Wrench, key: "solution", label: "Solution" },
   { icon: Settings, key: "implementation", label: "Implementation" },
-  { icon: TrendingUp, key: "result", label: "Result" },
+  { icon: TrendingUp, key: "result", label: "Goal" },
   { icon: CheckCircle, key: "maintenance", label: "Maintenance" },
 ];
 
@@ -57,10 +57,10 @@ export default function CaseStudies() {
           <div className="max-w-3xl">
             <div className="flex items-center gap-2 text-sm text-[var(--muted-foreground)] mb-6">
               <Link to="/" className="hover:text-[var(--energy-green)] transition-colors">Home</Link>
-              <span>/</span><span className="text-[var(--energy-green)]">Case Studies</span>
+              <span>/</span><span className="text-[var(--energy-green)]">Example Scenarios</span>
             </div>
             <div className="inline-flex items-center gap-2 glass-panel rounded-full px-4 py-1.5 mb-6 reveal">
-              <span className="text-xs font-medium tracking-[0.15em] text-[var(--energy-green)]">CASE STUDIES</span>
+              <span className="text-xs font-medium tracking-[0.15em] text-[var(--energy-green)]">Example Scenarios</span>
             </div>
             <h1 className="font-display font-bold text-4xl md:text-6xl leading-[0.95] tracking-tight reveal reveal-delay-1">
               <span className="text-gradient-light">FROM PROBLEM</span>
