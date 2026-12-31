@@ -83,7 +83,6 @@ export default function Contact() {
             <h3 className="font-display font-semibold text-[var(--electric)] mb-1.5">Phone</h3>
             <div className="flex flex-col gap-1">
               <a href={`tel:${c.phone1Intl}`} className="text-sm text-[var(--muted-foreground)] hover:text-[var(--energy-green)] transition-colors">{c.phone1}</a>
-              <a href={`tel:${c.phone2Intl}`} className="text-sm text-[var(--muted-foreground)] hover:text-[var(--energy-green)] transition-colors">{c.phone2}</a>
             </div>
           </div>
 
@@ -91,14 +90,14 @@ export default function Contact() {
             <div className="w-10 h-10 rounded-xl flex items-center justify-center mb-4" style={{ background: "color-mix(in srgb, var(--energy-green) 14%, transparent)" }}>
               <MessageCircle className="w-5 h-5 text-[var(--energy-green)]" />
             </div>
-            <h3 className="font-display font-semibold text-[var(--electric)] mb-1.5">WhatsApp</h3>
+            <h3 className="font-display font-semibold text-[var(--electric)] mb-1.5">WhatsApp Quote</h3>
             <a
               href={c.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-sm text-[var(--muted-foreground)] hover:text-[var(--energy-green)] transition-colors"
             >
-              <span className="w-2 h-2 rounded-full bg-[var(--energy-green)] animate-pulse" /> Chat with us — {c.phone1}
+              <span className="w-2 h-2 rounded-full bg-[var(--energy-green)] animate-pulse" /> Get a quote on WhatsApp — {c.phone1}
             </a>
           </div>
 
