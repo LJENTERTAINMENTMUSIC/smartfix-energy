@@ -11,9 +11,7 @@ const navLinks = [
   { label: "Solar", path: "/solar" },
   { label: "Hybrid", path: "/hybrid-energy" },
   { label: "Estate IPP", path: "/estate-ipp" },
-  { label: "ROI Calculator", path: "/calculator" },
-  { label: "My SmartFix", path: "/portal" },
-  { label: "Track Project", path: "/track" },
+  { label: "Calculator", path: "/calculator" },
   { label: "About", path: "/about" },
   { label: "Contact", path: "/contact" },
 ];
@@ -37,7 +35,7 @@ export default function Navbar() {
               <Link
                 key={link.label}
                 to={link.path}
-                className={`px-3 py-2 text-sm font-medium rounded-lg transition-colors ${
+                className={`px-2.5 py-2 text-sm font-medium rounded-lg whitespace-nowrap transition-colors ${
                   location.pathname === link.path.split("/")[1] && link.path !== "/#"
                     ? "text-[var(--energy-green)] font-semibold"
                     : "text-[var(--muted-foreground)] hover:text-[var(--electric)]"
